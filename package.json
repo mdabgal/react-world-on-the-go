@@ -2,7 +2,7 @@
   "name": "react-world-on-the-go",
   "private": true,
   "version": "0.0.0",
-   "homepage": "https://YOUR-USERNAME.github.io/react-world-on-the-go",
+  "homepage": "https://mdabgal.github.io/react-world-on-the-go",
   "type": "module",
   "scripts": {
     "dev": "vite",
